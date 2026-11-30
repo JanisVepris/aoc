@@ -17,12 +17,19 @@ func main() {
 	var day string
 	var downloadInput bool
 	var createTemplate bool
+	var listSolutions bool
 
 	flag.StringVar(&year, "y", "", "Year of the challenge")
 	flag.StringVar(&day, "d", "00", "Day of the challenge")
 	flag.BoolVar(&downloadInput, "dl", false, "Download input data for the specified day and year")
 	flag.BoolVar(&createTemplate, "t", false, "Create template solution.go for the specified day and year")
+	flag.BoolVar(&listSolutions, "l", false, "List all available solutions.")
 	flag.Parse()
+
+	if listSolutions {
+		ListSolutions()
+		return
+	}
 
 	if year == "" {
 		fmt.Println("Year must be specified.")
@@ -32,6 +39,7 @@ func main() {
 
 	day = str.PadLeft(day, 2, "0")
 
+
 	if day != "00" && createTemplate {
 		GenerateSolution(year, day)
 	}
@@ -40,7 +48,7 @@ func main() {
 		DownloadInput(year, day)
 	}
 
-	if createTemplate || downloadInput {
+	if createTemplate || downloadInput || listSolutions {
 		return
 	}
 

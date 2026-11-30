@@ -5,6 +5,7 @@ package main
 import (
 	"time"
 	"janisvepris/aoc/internal/crap"
+	"fmt"
 
 	day01_2022 "janisvepris/aoc/2022/day01"
 	day02_2022 "janisvepris/aoc/2022/day02"
@@ -130,3 +131,12 @@ var solutions = map[string]map[string]func(){
 	},
 }
 
+func ListSolutions() {
+	fmt.Println("Available solutions:")
+	for year, days := range solutions {
+		fmt.Printf("Year %s:\n", year)
+		for day := range days {
+			fmt.Printf("  Day %s\n", day)
+		}
+	}
+}

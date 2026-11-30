@@ -26,3 +26,14 @@ var solutions = map[string]map[string]func(){
 {{end}}	},
 {{end}}}
 {{end}}
+
+func ListSolutions() {
+	fmt.Println("Available solutions:")
+	for year, days := range solutions {
+		fmt.Printf("Year %s:\n", year)
+		for day := range days {
+			fmt.Printf("  Day %s\n", day)
+		}
+	}
+}
+

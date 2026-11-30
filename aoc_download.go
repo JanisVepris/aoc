@@ -13,6 +13,7 @@ func DownloadInput(year, day string) {
 
 	data, err := os.ReadFile("session")
 	if err != nil {
+		fmt.Printf("Session file not found. Please create a 'session' file with your Advent of Code session cookie.\n")
 		panic(err)
 	}
 	session = strings.TrimSpace(string(data))
