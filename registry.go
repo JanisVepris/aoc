@@ -4,8 +4,9 @@ package main
 
 import (
 	"time"
+    "fmt"
+    "slices"
 	"janisvepris/aoc/internal/crap"
-	"fmt"
 
 	day01_2022 "janisvepris/aoc/2022/day01"
 	day02_2022 "janisvepris/aoc/2022/day02"
@@ -131,12 +132,26 @@ var solutions = map[string]map[string]func(){
 	},
 }
 
+
 func ListSolutions() {
 	fmt.Println("Available solutions:")
-	for year, days := range solutions {
+	keys := make([]string, 0, len(solutions))
+	for year, _ := range solutions {
+		keys = append(keys, year)
+	}
+	slices.Sort(keys)
+
+	for _, year := range keys {
+		days := make([]string, 0, len(solutions[year]))
+		for day, _ := range solutions[year] {
+			days = append(days, day)
+		}
+		slices.Sort(days)
+
 		fmt.Printf("Year %s:\n", year)
-		for day := range days {
+		for _, day := range days {
 			fmt.Printf("  Day %s\n", day)
 		}
 	}
 }
+
