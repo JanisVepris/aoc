@@ -1,4 +1,4 @@
-# Advent of Code solutions 2022-2025 in Go
+# Advent of Code solutions 2022-2026 in Go
 
 ### Run a specific day
 
