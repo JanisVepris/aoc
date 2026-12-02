@@ -17,6 +17,14 @@ run `go run . -y=2024 -d=13 -dl`
 
 `go generate`
 
+### List available solutions
+
+`go run . -l`
+
+### See usage instructions
+
+Just run `go run .`
+
 ### Full preparation for a new solution
 
 - Creates a solution.go template file in the right directory
