@@ -7,13 +7,13 @@ import (
 	"janisvepris/aoc/internal/conv"
 	"janisvepris/aoc/internal/dsu"
 	"janisvepris/aoc/internal/files"
+	"janisvepris/aoc/internal/geom"
 	"janisvepris/aoc/internal/heap"
-	"janisvepris/aoc/internal/points"
 )
 
 var (
 	lines       []string
-	pointsSlice []points.Point3DF
+	pointsSlice []geom.Point3DF
 )
 
 type Pair struct {
@@ -26,7 +26,7 @@ func Setup() {
 
 	for _, line := range lines {
 		parts := strings.Split(line, ",")
-		pointsSlice = append(pointsSlice, points.Point3DF{
+		pointsSlice = append(pointsSlice, geom.Point3DF{
 			X: conv.StrToFloat64(parts[0]),
 			Y: conv.StrToFloat64(parts[1]),
 			Z: conv.StrToFloat64(parts[2]),

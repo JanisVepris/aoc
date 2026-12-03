@@ -3,12 +3,12 @@ package maths
 import (
 	"math"
 
-	"janisvepris/aoc/internal/points"
+	"janisvepris/aoc/internal/geom"
 )
 
 // RectilinearDistance calculates the rectilinear distance between two 2D points.
 // Also known as Manhattan distance or Taxicab distance
-func RectilinearDistance(a, b points.Point2D) int {
+func RectilinearDistance(a, b geom.Point2D) int {
 	return AbsInt(a.X-b.X) + AbsInt(a.Y-b.Y)
 }
 

@@ -1,5 +1,5 @@
-// Package points provides structures for representing points in space.
-package points
+// Package geom provides structures for representing points in space.
+package geom
 
 type Point2D struct {
 	X int
