@@ -61,6 +61,7 @@ import (
 	day01_2026 "janisvepris/aoc/2026/day01"
 	day02_2026 "janisvepris/aoc/2026/day02"
 	day03_2026 "janisvepris/aoc/2026/day03"
+	day04_2026 "janisvepris/aoc/2026/day04"
 )
 
 
@@ -137,6 +138,7 @@ var solutions = map[string]map[string]func(){
 		"01": func() { runSolution(day01_2026.Setup, day01_2026.Part1, day01_2026.Part2) },
 		"02": func() { runSolution(day02_2026.Setup, day02_2026.Part1, day02_2026.Part2) },
 		"03": func() { runSolution(day03_2026.Setup, day03_2026.Part1, day03_2026.Part2) },
+		"04": func() { runSolution(day04_2026.Setup, day04_2026.Part1, day04_2026.Part2) },
 	},
 }
 
